@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Prévia do sistema operacional espacial do portfólio de Henrique."
+    >
+    <title>Sistema Espacial | Henrique</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="./js/system.js"></script>
+  </head>
+  <body>
+    <main id="os" class="os" data-state="off">
+      <div class="stars" aria-hidden="true"></div>
+      <section class="screen" aria-live="polite">
+        <div class="power-screen">
+          <div class="planet planet--off" aria-hidden="true">
+            <canvas id="earth-preview"></canvas>
+          </div>
+          <h1>Aqui cada ideia é uma nova descoberta</h1>
+          <p class="screen-copy">Aguardo autorização para iniciar a viagem.</p>
+          <button class="launch-button" id="launch-button" type="button">
+            <svg class="power-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2v10m5.07-7.07a8 8 0 1 1-10.14 0" />
+            </svg>
+            Ligar sistema
+          </button>
+        </div>
+
+        <div class="boot-screen" aria-hidden="true">
+          <h1>Preparando a viagem</h1>
+          <p class="screen-copy" id="boot-status">Inicializando os sistemas...</p>
+          <div class="flight-path" aria-hidden="true">
+            <canvas id="boot-scene"></canvas>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <span class="progress-bar"></span>
+          </div>
+        </div>
+
+        <div class="home-screen" aria-hidden="true">
+          <header class="desktop-header">
+            <div>
+              <p class="eyebrow">SISTEMA OPERACIONAL ESPACIAL</p>
+              <h1>Bem vindo</h1>
+            </div>
+            <span class="system-status"><span></span> Sistema online</span>
+          </header>
+          <div class="home-content">
+            <section class="desktop-space" aria-label="Paisagem espacial">
+              <div class="planet planet--home" aria-hidden="true"></div>
+              <span class="orbit orbit--one" aria-hidden="true"></span>
+              <span class="orbit orbit--two" aria-hidden="true"></span>
+              <p>Role para explorar os projetos</p>
+            </section>
+
+            <section class="projects-section" aria-labelledby="projects-title">
+              <div class="projects-heading">
+                <div>
+                  <p class="eyebrow">PORTFÓLIO</p>
+                  <h2 id="projects-title">Projetos em órbita</h2>
+                </div>
+                <output id="project-zoom-value" class="zoom-value" for="project-zoom">
+                  1.0x
+                </output>
+              </div>
+              <label class="zoom-label" for="project-zoom">
+                Aproxime até 2.5x para revelar os projetos
+              </label>
+              <input
+                id="project-zoom"
+                class="zoom-control"
+                type="range"
+                min="1"
+                max="3"
+                step="0.1"
+                value="1"
+                aria-describedby="project-zoom-hint"
+              >
+              <p id="project-zoom-hint" class="project-hint" role="status" aria-live="polite">
+                Arraste o controle até 2.5x para ver os jogos.
+              </p>
+
+              <div class="project-scroll" aria-label="Lista de projetos Roblox">
+                <div id="project-gallery" class="project-gallery" hidden>
+                  <a
+                    class="project-card"
+                    href="https://www.roblox.com/pt/games/114484069861295/Space-Obby"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img
+                      class="project-icon"
+                      src="./assets/space-obby.png"
+                      alt="Ícone do jogo Space Obby"
+                    >
+                    <span class="project-card-copy">
+                      <strong>Space Obby</strong>
+                      <span>Abrir no Roblox</span>
+                    </span>
+                    <span class="project-arrow" aria-hidden="true">↗</span>
+                  </a>
+                  <article class="project-card project-card--upcoming">
+                    <span class="project-icon project-icon--upcoming" aria-hidden="true">
+                      <svg viewBox="0 0 48 48" fill="none">
+                        <path d="M14 18h20a7 7 0 0 1 6.7 5l2 7a5 5 0 0 1-7.6 5.5L29 31H19l-6.1 4.5A5 5 0 0 1 5.3 30l2-7a7 7 0 0 1 6.7-5Z" />
+                        <path d="M16 23v8m-4-4h8m12-2h.1m5 5h.1" />
+                      </svg>
+                    </span>
+                    <span class="project-card-copy">
+                      <strong>Em breve</strong>
+                      <span>Próximo projeto Roblox</span>
+                    </span>
+                  </article>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

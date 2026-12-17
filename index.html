@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Uma viagem espacial pelo portfólio de jogos de um criador."
+    >
+    <title>Viagem no Espaço | Portfólio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="js/loading.js"></script>
+  </head>
+  <body>
+    <main class="launch-screen">
+      <canvas id="space-scene" aria-hidden="true"></canvas>
+      <div class="space-vignette" aria-hidden="true"></div>
+      <header class="intro">
+        <p class="eyebrow">PORTFÓLIO INTERGALÁCTICO</p>
+        <h1>Uma jornada começa aqui</h1>
+        <p class="intro-copy">Preparando uma viagem por mundos de ideias e jogos.</p>
+      </header>
+
+      <section class="journey-status" aria-label="Progresso da viagem espacial">
+        <p id="status-text" role="status" aria-live="polite">
+          Carregando modelos 3D...
+        </p>
+        <div class="progress-track" aria-hidden="true">
+          <span id="progress-bar" class="progress-bar"></span>
+        </div>
+        <p id="progress-label" class="progress-label">Rota: Terra → Lua</p>
+      </section>
+    </main>
+  </body>
+</html>
